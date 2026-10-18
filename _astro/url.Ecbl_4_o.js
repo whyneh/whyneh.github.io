@@ -1,0 +1,1 @@
+var e=e=>{try{return decodeURI(e)}catch{return e}},t=t=>{let n=e(t);return!n||n===`/`?`/`:n.replace(/\/+$/,``)||`/`},n=(e,n)=>{let r=t(e),i=t(n);return i===`/`?r===`/`:r===i||r.startsWith(`${i}/`)};export{t as n,n as t};
