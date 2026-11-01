@@ -6,14 +6,14 @@
   --at-color-sub:#757575;
   --at-color-grey:#747474;
   --at-color-meta:#697182;
-  --at-color-border:#CD9DFA;
-  --at-color-light:#8EC5FC;
+  --at-color-border:var(--color-frame-hairline);
+  --at-color-light:oklch(88% 0.05 290);
   --at-color-bg:#fff;
   --at-color-bg-transl:rgba(255,255,255,0.94);
   --at-color-bg-grey:#f3f4f5;
   --at-color-bg-grey-transl:rgba(244,244,244,0.75);
-  --at-color-bg-light:rgba(29,161,242,0.1);
-  --at-color-main:#CD9DFA;
+  --at-color-bg-light:oklch(from var(--color-primary) l c h / 0.08);
+  --at-color-main:var(--color-primary);
   --at-color-red:var(--color-secondary);
   --at-color-pink:var(--color-secondary);
   --at-color-yellow:var(--color-secondary);
@@ -55,7 +55,7 @@
 }
 @keyframes atkFlashOnce {
   0% {
-    background: #0083ff33;
+    background: oklch(50% 0.13 285 / 0.12);
   }
   to {
     background: transparent;
@@ -159,7 +159,7 @@
   display: inline-block;
   color: var(--at-color-meta);
   background: var(--at-color-bg-grey);
-  background-color: #8EC5FC !important;
+  background-color: oklch(from var(--color-secondary) l c h / 0.1) !important;
   padding: 0 6px;
   line-height: 17px;
   border-radius: 3px;
@@ -509,7 +509,7 @@
   text-align: center;
 }
 .atk-list-read-more {
-  border-top: 1px dashed var(--at-color-border);
+  border-top: 1px solid var(--at-color-border);
   margin-top: 28px;
   padding-bottom: 25px;
 }
@@ -1561,7 +1561,7 @@ img[atk-emoticon] {
 /* --- 编辑器设计：手写留言纸条 --- */
 .artalk .atk-main-editor {
 	background: var(--color-paper-page) !important;
-	border: 1.5px dashed var(--color-dashed-line) !important;
+	border: var(--rule-card) !important;
 	border-radius: 24px 16px 26px 14px / 16px 26px 14px 24px !important;
 	padding: 1rem 1.25rem 0.85rem !important;
 	box-shadow:
@@ -1584,13 +1584,13 @@ img[atk-emoticon] {
 	grid-template-columns: repeat(3, 1fr) !important;
 	gap: 0.75rem !important;
 	padding: 0 0 0.4rem !important;
-	border-bottom: 1.5px dashed oklch(from var(--color-pen-line) l c h / 0.5) !important;
+	border-bottom: var(--rule-quiet) !important;
 }
 
 .artalk .atk-main-editor .atk-header input {
 	background: transparent !important;
 	border: 0 !important;
-	border-bottom: 1.5px dashed oklch(from var(--color-pen-line) l c h / 0.45) !important;
+	border-bottom: var(--rule-quiet) !important;
 	border-radius: 0 !important;
 	padding: 0.45rem 0.1rem 0.35rem !important;
 	font-size: var(--text-sm) !important;
@@ -1605,7 +1605,7 @@ img[atk-emoticon] {
 
 .artalk .atk-main-editor .atk-header input:hover {
 	border-bottom-width: 1.5px !important;
-	border-bottom-style: dashed !important;
+	border-bottom-style: solid !important;
 	border-bottom-color: oklch(from var(--color-primary) l c h / 0.3) !important;
 }
 
@@ -1636,13 +1636,13 @@ img[atk-emoticon] {
 
 .artalk .atk-main-editor > .atk-textarea-wrap > .atk-comment-closed {
 	background: transparent !important;
-	border-top: 1.5px dashed oklch(from var(--color-pen-line) l c h / 0.5) !important;
+	border-top: var(--rule-quiet) !important;
 	color: var(--color-text-subtle) !important;
 	font-size: var(--text-xs) !important;
 }
 
 .artalk .atk-bottom {
-	border-top: 1.5px dashed oklch(from var(--color-pen-line) l c h / 0.5) !important;
+	border-top: var(--rule-quiet) !important;
 	padding: 0.6rem 0 0 !important;
 	align-items: center !important;
 }
@@ -1746,7 +1746,7 @@ img[atk-emoticon] {
 .artalk .atk-list-header {
 	margin: 2.5rem 0 1.2rem !important;
 	padding: 0 0 0.75rem !important;
-	border-bottom: 1.5px dashed oklch(from var(--color-pen-line) l c h / 0.5) !important;
+	border-bottom: var(--rule-quiet) !important;
 }
 
 .artalk .atk-list-header .atk-text {
@@ -1784,7 +1784,7 @@ img[atk-emoticon] {
 
 .artalk .atk-dropdown-wrap .atk-dropdown {
 	background: var(--color-slip-btn) !important;
-	border: 1.5px dashed var(--color-dashed-line) !important;
+	border: var(--rule-card) !important;
 	border-radius: 14px 8px 16px 9px / 9px 15px 8px 16px !important;
 	box-shadow:
 		0 6px 18px oklch(from var(--color-shadow-tint) l c h / 0.1),
@@ -1962,7 +1962,7 @@ img[atk-emoticon] {
 	margin: 0.75rem 0 !important;
 	padding: 0.6rem 0.95rem 0.7rem 1.15rem !important;
 	background: oklch(from var(--color-primary) l c h / 0.035) !important;
-	border: 1.5px dashed oklch(from var(--color-pen-line) l c h / 0.5) !important;
+	border: var(--rule-card) !important;
 	border-radius: 12px 7px 14px 8px / 8px 13px 7px 14px !important;
 	color: var(--color-text-muted) !important;
 }
@@ -1994,7 +1994,7 @@ img[atk-emoticon] {
 	margin: 0.75rem 0 !important;
 	padding: 0.9rem 1rem !important;
 	background: oklch(from var(--color-primary) l c h / 0.04) !important;
-	border: 1.5px dashed oklch(from var(--color-pen-line) l c h / 0.45) !important;
+	border: var(--rule-quiet) !important;
 	border-radius: 14px 8px 16px 9px / 9px 15px 8px 16px !important;
 	overflow-x: auto;
 }
@@ -2015,7 +2015,7 @@ img[atk-emoticon] {
 	padding: 0.55rem 0.9rem 0.6rem 1.1rem !important;
 	background: oklch(from var(--color-primary) l c h / 0.03) !important;
 	border: 0 !important;
-	border-left: 2px dashed oklch(from var(--color-pen-line) l c h / 0.6) !important;
+	border-left: 2px solid oklch(from var(--color-rule) l c h / 0.6) !important;
 	border-radius: 10px 6px 12px 7px / 7px 11px 6px 12px !important;
 }
 
@@ -2041,7 +2041,7 @@ img[atk-emoticon] {
 	padding: 0.5rem 0.9rem !important;
 	background: var(--color-warning-surface) !important;
 	border: 0 !important;
-	border-left: 2px dashed oklch(from var(--artalk-secondary) l c h / 0.4) !important;
+	border-left: 2px solid oklch(from var(--artalk-secondary) l c h / 0.4) !important;
 	border-radius: 10px 6px 12px 7px / 7px 11px 6px 12px !important;
 	color: var(--color-warning-deep) !important;
 	font-size: var(--text-xs) !important;
@@ -2057,7 +2057,7 @@ img[atk-emoticon] {
 
 /* 长评论展开 */
 .artalk .atk-height-limit-btn {
-	border: 1.5px dashed var(--color-dashed-line) !important;
+	border: var(--rule-card) !important;
 	border-radius: 12px 7px 13px 8px / 8px 13px 7px 12px !important;
 	background: var(--color-slip-btn) !important;
 	color: var(--color-text-muted) !important;
@@ -2077,7 +2077,7 @@ img[atk-emoticon] {
 .artalk .atk-comment-children {
 	margin: 0.85rem 0 0 0.6rem !important;
 	padding-left: 1.1rem !important;
-	border-left: 1.5px dashed oklch(from var(--color-pen-line) l c h / 0.5) !important;
+	border-left: var(--rule-quiet) !important;
 }
 
 .artalk .atk-comment-children .atk-comment {
@@ -2140,7 +2140,7 @@ img[atk-emoticon] {
 .artalk-skeleton-comment,
 .artalk-skeleton-list-header {
 	background: var(--color-paper-page) !important;
-	border: 1.5px dashed oklch(from var(--color-pen-line) l c h / 0.4) !important;
+	border: var(--rule-quiet) !important;
 	position: relative;
 	animation: artalk-skeleton-breathe 1.8s ease-in-out infinite;
 }
@@ -2201,7 +2201,7 @@ img[atk-emoticon] {
 
 .artalk .atk-pagination > .atk-input {
 	background: transparent !important;
-	border: 1.5px dashed oklch(from var(--color-pen-line) l c h / 0.5) !important;
+	border: var(--rule-card) !important;
 	border-radius: 12px 7px 13px 8px / 8px 13px 7px 12px !important;
 	height: 2rem !important;
 	width: 3.6rem !important;
@@ -2217,14 +2217,14 @@ img[atk-emoticon] {
 
 /* --- 加载更多：待补空位纸条 --- */
 .artalk .atk-list-read-more {
-	border-top: 1.5px dashed oklch(from var(--color-pen-line) l c h / 0.5) !important;
+	border-top: var(--rule-quiet) !important;
 	margin-top: 1.75rem !important;
 	padding-bottom: 1.6rem !important;
 }
 
 .artalk .atk-list-read-more .atk-list-read-more-inner {
 	background: var(--color-slip-btn) !important;
-	border: 1.5px dashed var(--color-dashed-line) !important;
+	border: var(--rule-card) !important;
 	border-radius: 22px 10px 26px 12px / 12px 24px 10px 26px !important;
 	width: 8.5rem !important;
 	height: 2.4rem !important;
@@ -2254,7 +2254,7 @@ img[atk-emoticon] {
 	align-items: center !important;
 	font-size: var(--text-sm) !important;
 	color: var(--color-text-subtle) !important;
-	border: 1.5px dashed oklch(from var(--color-pen-line) l c h / 0.5) !important;
+	border: var(--rule-card) !important;
 	border-radius: 16px 26px 14px 24px / 22px 14px 26px 16px !important;
 }
 
@@ -2303,7 +2303,7 @@ img[atk-emoticon] {
 
 .atk-sidebar-layer {
 	background: var(--color-paper-page) !important;
-	border-left: 1.5px dashed var(--color-dashed-line) !important;
+	border-left: var(--rule-quiet) !important;
 	box-shadow: -8px 0 24px oklch(from var(--color-shadow-tint) l c h / 0.1);
 }
 
@@ -2326,7 +2326,7 @@ img[atk-emoticon] {
 
 .atk-sidebar-layer .atk-sidebar-iframe-wrap .atk-err-alert {
 	background: var(--color-paper-page) !important;
-	border: 1.5px dashed var(--color-dashed-line) !important;
+	border: var(--rule-card) !important;
 	border-radius: 20px 12px 24px 14px / 14px 22px 12px 24px !important;
 }
 
@@ -2340,7 +2340,7 @@ img[atk-emoticon] {
 .atk-layer-dialog-wrap > .atk-layer-dialog {
 	width: min(26rem, 90%) !important;
 	background: var(--color-paper-page) !important;
-	border: 1.5px dashed var(--color-dashed-line) !important;
+	border: var(--rule-card) !important;
 	border-radius: 20px 12px 24px 14px / 14px 22px 12px 24px !important;
 	padding: 1.4rem 1.5rem !important;
 	box-shadow:
@@ -2350,7 +2350,7 @@ img[atk-emoticon] {
 
 .atk-layer-dialog-wrap > .atk-layer-dialog > .atk-layer-dialog-content input {
 	background: var(--color-white) !important;
-	border: 1.5px dashed oklch(from var(--color-pen-line) l c h / 0.55) !important;
+	border: var(--rule-card) !important;
 	border-radius: 12px 7px 13px 8px / 8px 13px 7px 12px !important;
 	color: var(--color-text) !important;
 	font-size: var(--text-sm) !important;
@@ -2389,7 +2389,7 @@ img[atk-emoticon] {
 	position: relative;
 	background: var(--color-slip-btn) !important;
 	color: var(--color-text) !important;
-	border: 1.5px dashed var(--color-dashed-line) !important;
+	border: var(--rule-card) !important;
 	border-radius: 14px 8px 16px 9px / 9px 15px 8px 16px !important;
 	font-size: var(--text-xs) !important;
 	padding: 0.55rem 0.9rem 0.55rem 1.4rem !important;
@@ -2420,7 +2420,7 @@ img[atk-emoticon] {
 
 .artalk .atk-editor-plug-emoticons > .atk-grp-switcher {
 	background: var(--color-paper-page) !important;
-	border-top: 1.5px dashed oklch(from var(--color-pen-line) l c h / 0.5) !important;
+	border-top: var(--rule-quiet) !important;
 	border-bottom: 0 !important;
 }
 
