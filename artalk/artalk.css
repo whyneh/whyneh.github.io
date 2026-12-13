@@ -1722,9 +1722,6 @@ img[atk-emoticon] {
 
 .artalk .atk-send-btn:hover {
 	background: oklch(from var(--color-primary) l c h / 0.16) !important;
-	box-shadow:
-		0 5px 12px oklch(from var(--color-shadow-tint) l c h / 0.12),
-		inset 0 1px 1px oklch(100% 0 0 / 0.6) !important;
 }
 
 .artalk .atk-send-btn:focus-visible,
@@ -2296,9 +2293,7 @@ img[atk-emoticon] {
 
 /* --- 弹层：纸卡 + 遮罩幕布 --- */
 .atk-layer-wrap .atk-layer-mask {
-	background: oklch(22% 0.03 230 / 0.12) !important;
-	backdrop-filter: blur(10px);
-	-webkit-backdrop-filter: blur(10px);
+	background: var(--color-overlay);
 }
 
 .atk-sidebar-layer {
@@ -2332,9 +2327,7 @@ img[atk-emoticon] {
 
 /* --- 对话框：纸卡确认 --- */
 .atk-layer-dialog-wrap {
-	background: oklch(22% 0.03 230 / 0.12) !important;
-	backdrop-filter: blur(10px);
-	-webkit-backdrop-filter: blur(10px);
+	background: var(--color-overlay);
 }
 
 .atk-layer-dialog-wrap > .atk-layer-dialog {
