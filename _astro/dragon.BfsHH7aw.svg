@@ -195,7 +195,7 @@
 		<path fill="#e2d9e1" stroke="none" d="M566 482q14-20 49-7l10 12-22-1 1 15-18-4 2-12Z"/>
 		<!-- 折线止于报头上沿，越过整行标题后从正文续起。 -->
 		<path d="M454 376l-.5 9M452 446l-2 45" stroke="#8a7b91" stroke-width="2" stroke-opacity=".32"/>
-		<text fill="#292330" stroke="none" font-family="'Maple Mono NF CN', sans-serif" font-weight="700" font-size="36"><textPath href="#doom-headline" textLength="374" lengthAdjust="spacingAndGlyphs">《GPT6.3 Astra发布》</textPath></text>
+		<text fill="#292330" stroke="none" font-weight="700" font-size="36"><textPath href="#doom-headline" textLength="374" lengthAdjust="spacingAndGlyphs">《GPT6.3 Astra发布》</textPath></text>
 		<!-- 纸边的投影与握紧的指节 -->
 		<path fill="#463852" fill-opacity=".15" stroke="none" d="M318 393q20 3 20 20l-2 17q0 18-16 14Zm368 55q-7 5-16 6-14 2-13 10-8 7-2 16-4 10 6 14l8 8Z"/>
 		<g fill="url(#doom-skin)" stroke="#60485c" stroke-width="3.6">
