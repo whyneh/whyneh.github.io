@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="generator" content="Astro v7.4.0"><title>Redis</title><meta name="title" content="Redis"><meta name="description" content="学习Redis的笔记"><link rel="canonical" href="https://yww52.com/posts/bae4ff13/"><link rel="preconnect" href="https://fontsapi.zeoseven.com" crossorigin><link rel="stylesheet" href="https://fontsapi.zeoseven.com/442/main/result.css" crossorigin><link rel="stylesheet" href="https://fontsapi.zeoseven.com/442/bold/result.css" crossorigin><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="sitemap" href="/sitemap-index.xml"><link rel="alternate" type="application/rss+xml" title="yww" href="https://yww52.com/rss2.xml"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.BDCjmQ8c.js"></script><meta property="og:type" content="article"><meta property="og:url" content="https://yww52.com/posts/bae4ff13/"><meta property="og:title" content="Redis"><meta property="og:description" content="学习Redis的笔记"><meta property="og:image" content="https://img.yww52.com/2021/2/2021-2-15/top_img.jpg"><meta property="twitter:card" content="summary_large_image"><meta property="twitter:url" content="https://yww52.com/posts/bae4ff13/"><meta property="twitter:title" content="Redis"><meta property="twitter:description" content="学习Redis的笔记"><meta property="twitter:image" content="https://img.yww52.com/2021/2/2021-2-15/top_img.jpg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Redis","description":"学习Redis的笔记","image":"https://img.yww52.com/2021/2/2021-2-15/top_img.jpg","url":"https://yww52.com/posts/bae4ff13/","mainEntityOfPage":{"@type":"WebPage","@id":"https://yww52.com/posts/bae4ff13/"},"datePublished":"2021-02-15T00:00:00.000Z","dateModified":"2021-02-15T00:00:00.000Z","author":{"@type":"Person","name":"yw"},"publisher":{"@type":"Organization","name":"yww"},"articleSection":"我的技术学习物语果然有问题"}</script><link rel="stylesheet" href="/_astro/fancybox.Ddo6z-bv.css"><style>.artalk-comments{width:var(--post-column-width,100%);margin:0 auto}.artalk-comments .artalk-retry:not([hidden]){border:var(--rule-btn);background:var(--color-slip-btn);min-height:44px;box-shadow:0 3px 8px oklch(from var(--color-shadow-tint) l c h / .07);color:var(--color-active);font:700 var(--text-sm) / 1.5 var(--font-body);cursor:pointer;border-radius:14px 8px 16px 9px/9px 15px 8px 16px;margin:1rem auto;padding:.65rem 1.25rem;transition:background-color .2s;display:block}.artalk-comments .artalk-retry:is(:hover,:focus-visible,:active){background:var(--color-tint-active)}.artalk-retry:focus-visible{outline:2px solid var(--color-focus);outline-offset:3px}.artalk{--at-color-font:var(--color-text);--at-color-deep:var(--color-text);--at-color-sub:var(--color-text-muted);--at-color-grey:var(--color-text-muted);--at-color-meta:var(--color-text-subtle);--at-color-border:var(--color-frame-hairline);--at-color-main:var(--color-primary);--at-color-bg:var(--color-slip-paper);--at-color-bg-transl:oklch(from var(--color-slip-paper) l c h / .92);--at-color-bg-grey:oklch(from var(--color-primary) l c h / .05);--at-color-bg-light:oklch(from var(--color-primary) l c h / .08);--at-color-yellow:var(--color-secondary);--at-color-red:var(--color-error);--at-color-pink:var(--color-error);--at-color-green:var(--color-success)}.artalk-loading{flex-direction:column;gap:1.5rem;padding:2rem 0;display:flex}.artalk-skeleton-editor,.artalk-skeleton-list-header,.artalk-skeleton-comment{background:var(--color-paper-page);border:var(--rule-quiet);animation:1.8s ease-in-out infinite artalk-skeleton-breathe}.artalk-skeleton-editor{border-radius:24px 16px 26px 14px/16px 26px 14px 24px;height:180px}.artalk-skeleton-list-header{border-radius:12px 7px 13px 8px/8px 13px 7px 12px;width:30%;height:40px}.artalk-skeleton-comment{border-radius:16px 26px 14px 24px/22px 14px 26px 16px;height:96px}@keyframes artalk-skeleton-breathe{0%,to{opacity:.55}50%{opacity:1}}@media (prefers-reduced-motion:reduce){.artalk-skeleton-editor,.artalk-skeleton-list-header,.artalk-skeleton-comment{animation:none}}
-</style><link rel="stylesheet" href="/_astro/_..CdfcyWjU.css"><link rel="stylesheet" href="/_astro/BlogLayout.YYG2bxmb.css"><style>[data-astro-transition-scope="astro-62usdumd-1"] { view-transition-name: astro-62usdumd-1; }@layer astro { ::view-transition-old(astro-62usdumd-1) { 
+</style><link rel="stylesheet" href="/_astro/_..gfrWwKi4.css"><link rel="stylesheet" href="/_astro/BlogLayout.YYG2bxmb.css"><style>[data-astro-transition-scope="astro-62usdumd-1"] { view-transition-name: astro-62usdumd-1; }@layer astro { ::view-transition-old(astro-62usdumd-1) { 
 	animation-duration: 180ms;
 	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
 	animation-fill-mode: both;
@@ -113,11 +113,11 @@
 <h1 id="安装">安装</h1>
 <h2 id="windows">windows</h2>
 <p>windows的只需要下载他们提供的压缩包使用就好了。</p>
-<p><a class="markdown-image-link" data-fancybox="markdown-image-1" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img1.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img1.png" alt="" decoding="async" loading="lazy" data-image-pending=""></a></p>
+<p><a class="markdown-image-link" data-fancybox="markdown-image-1" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img1.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img1.png" alt="" decoding="async" loading="lazy" width="1232" height="700"></a></p>
 <p>打开服务后就能看到服务的信息，默认端口为6379</p>
-<p><a class="markdown-image-link" data-fancybox="markdown-image-2" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img2.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img2.png" alt="" decoding="async" loading="lazy" data-image-pending=""></a></p>
+<p><a class="markdown-image-link" data-fancybox="markdown-image-2" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img2.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img2.png" alt="" decoding="async" loading="lazy" width="1223" height="639"></a></p>
 <p>接下来来确认一下服务是否真的开启了，打开客户端，使用<code>ping</code>命令来测试，出现<code>PONG</code>表示已经连接到了Redis的服务。</p>
-<p><a class="markdown-image-link" data-fancybox="markdown-image-3" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img3.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img3.png" alt="" decoding="async" loading="lazy" data-image-pending=""></a></p>
+<p><a class="markdown-image-link" data-fancybox="markdown-image-3" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img3.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img3.png" alt="" decoding="async" loading="lazy" width="1223" height="639"></a></p>
 <div class="note note--info"><p>windows的版本活跃度很低，而且官网也不推荐使用windows，所以还是尽量使用Linux，之后的使用我也是使用Linux来测试。</p></div>
 <h2 id="linux">Linux</h2>
 <p>去到redis的github就能下载到压缩包使用。</p>
@@ -517,16 +517,16 @@
 <li>
 <p>save命令（不建议使用）</p>
 <p>save是一个同步的命令，也就是说执行save命令，会让Redis的服务器发生阻塞，直到RDB持久化完成，其他命令才能正常进行。</p>
-<p><a class="markdown-image-link" data-fancybox="markdown-image-4" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img4.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img4.png" alt="" decoding="async" loading="lazy" data-image-pending=""></a></p>
+<p><a class="markdown-image-link" data-fancybox="markdown-image-4" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img4.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img4.png" alt="" decoding="async" loading="lazy" width="800" height="200"></a></p>
 </li>
 <li>
 <p>bgsave命令</p>
 <p>bgsave是一个异步的命令，执行bgsave命令，Redis会<code>fork</code>一个子进程来进行RDB持久化，只有fork时才会阻塞，其他时间Redis正常运行。</p>
-<p><a class="markdown-image-link" data-fancybox="markdown-image-5" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img5.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img5.png" alt="" decoding="async" loading="lazy" data-image-pending=""></a></p>
+<p><a class="markdown-image-link" data-fancybox="markdown-image-5" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img5.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img5.png" alt="" decoding="async" loading="lazy" width="900" height="700"></a></p>
 </li>
 </ul>
 <h3 id="自动触发">自动触发</h3>
-<p><a class="markdown-image-link" data-fancybox="markdown-image-6" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img6.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img6.png" alt="" decoding="async" loading="lazy" data-image-pending=""></a></p>
+<p><a class="markdown-image-link" data-fancybox="markdown-image-6" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img6.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img6.png" alt="" decoding="async" loading="lazy" width="800" height="200"></a></p>
 <ul>
 <li>
 <p>满足配置文件中save配置的文件，默认配置如下，可以自己配置</p>
@@ -554,7 +554,7 @@
 <h2 id="aof">AOF</h2>
 <p>AOF持久化全称<code>Append Only File</code>，当我们执行的改变数据的操作时就会将该命令追加到一个AOF文件的末尾，当Redis服务重新启动的时候，就会重新执行AOF文件内的命令，用来同步数据。</p>
 <div class="note note--info"><p>AOF不是默认的持久化方式，故默认关闭的，需要去配置文件手动开启。</p></div>
-<p><a class="markdown-image-link" data-fancybox="markdown-image-7" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img7.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img7.png" alt="" decoding="async" loading="lazy" data-image-pending=""></a></p>
+<p><a class="markdown-image-link" data-fancybox="markdown-image-7" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img7.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img7.png" alt="" decoding="async" loading="lazy" width="700" height="200"></a></p>
 <h3 id="aof触发策略">AOF触发策略</h3>
 <figure class="markdown-code-block"><div class="markdown-code-block__surface"><figcaption class="markdown-code-block__header"><span class="markdown-code-block__lang">bash</span><button type="button" class="markdown-code-block__copy" aria-label="复制代码" title="复制代码"></button></figcaption><pre class="astro-code catppuccin-macchiato" style="background-color:#24273a;color:#cad3f5; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#939AB7;font-style:italic"># appendfsync always	</span></span>
 <span class="line"><span style="color:#8AADF4;font-style:italic">appendfsync</span><span style="color:#A6DA95"> everysec</span></span>
@@ -576,7 +576,7 @@
 <h3 id="重写机制">重写机制</h3>
 <p>当命令不断被追加到AOF文件内，文件会越来越大，这对使用来说很不好，所以Redis提供了一个AOF的重写机制来解决这个问题，将AOF文件内的命令优化，重写为可以恢复到当前数据的最小指令集，从而减少文件的大小，达到压缩AOF文件的目的。</p>
 <p>触发流程如下。</p>
-<p><a class="markdown-image-link" data-fancybox="markdown-image-8" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img8.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img8.png" alt="" decoding="async" loading="lazy" data-image-pending=""></a></p>
+<p><a class="markdown-image-link" data-fancybox="markdown-image-8" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img8.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img8.png" alt="" decoding="async" loading="lazy" width="900" height="750"></a></p>
 <h3 id="手动触发-1">手动触发</h3>
 <p>手动输入<code>bgrewriteaof</code>命令触发重写机制。</p>
 <h3 id="自动触发-1">自动触发</h3>
@@ -586,7 +586,7 @@
 <span class="line"><span style="color:#8AADF4;font-style:italic">auto-aof-rewrite-percentage</span><span style="color:#F5A97F"> 100</span></span>
 <span class="line"><span style="color:#8AADF4;font-style:italic">auto-aof-rewrite-min-size</span><span style="color:#A6DA95"> 64mb</span></span></code></pre></div><span class="markdown-code-block__copy-tip" aria-hidden="true">复制成功</span></figure>
 <h2 id="持久化流程">持久化流程</h2>
-<p><a class="markdown-image-link" data-fancybox="markdown-image-9" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img9.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img9.png" alt="" decoding="async" loading="lazy" data-image-pending=""></a></p>
+<p><a class="markdown-image-link" data-fancybox="markdown-image-9" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img9.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img9.png" alt="" decoding="async" loading="lazy" width="900" height="750"></a></p>
 <h1 id="过期key">过期Key</h1>
 <h2 id="为什么要设置过期key">为什么要设置过期Key</h2>
 <p>之前有提到过设置过期时间，那么就会有一个问题，为什么我们要多此一举去设置一个过期时间呢？</p>
@@ -681,9 +681,9 @@
 <span class="line"><span style="color:#8AADF4;font-style:italic">unsubscribe</span><span style="color:#CAD3F5"> [channel[channel...]]</span></span></code></pre><button type="button" class="markdown-code-block__expand" aria-label="展开全部代码" title="展开全部代码">展开</button></div><span class="markdown-code-block__copy-tip" aria-hidden="true">复制成功</span></figure>
 <h1 id="主从复制读写分离">主从复制，读写分离</h1>
 <p>当数据量过大的时候，服务器的压力就会提高，为了解决这个问题，Redis提供了<code>主从复制，读写分离</code>的方案，因为大部分的压力是读操作，所以可以搭建一个Redis集群（最低要求三台，一主二从)，主节点负责写操作，从节点用来提供读的服务，这样就能减少服务器的压力了。</p>
-<p><a class="markdown-image-link" data-fancybox="markdown-image-10" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img10.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img10.png" alt="" decoding="async" loading="lazy" data-image-pending=""></a></p>
+<p><a class="markdown-image-link" data-fancybox="markdown-image-10" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img10.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img10.png" alt="" decoding="async" loading="lazy" width="900" height="500"></a></p>
 <p>当然还可以有以下这种情况</p>
-<p><a class="markdown-image-link" data-fancybox="markdown-image-11" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img11.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img11.png" alt="" decoding="async" loading="lazy" data-image-pending=""></a></p>
+<p><a class="markdown-image-link" data-fancybox="markdown-image-11" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img11.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img11.png" alt="" decoding="async" loading="lazy" width="900" height="600"></a></p>
 <p>节点是既可以当主节点，又可以当子节点的。</p>
 <p>Redis的主从复制表示只有主节点能进行写操作，从节点是不能进行写操作的，只能进行读操作，主节点的数据会同步到子节点，达到整个集群的数据一致。</p>
 <h2 id="同步机制">同步机制</h2>
@@ -864,10 +864,10 @@
 <p>先来简单了解一下哨兵模式。</p>
 <p>哨兵是一个独立的进程，在Redis的命令中也能看到它<code>redis-sentinel</code>。</p>
 <p>该进程通过向各个节点发送命令，通过节点返回的信息来监控节点的使用情况。</p>
-<p><a class="markdown-image-link" data-fancybox="markdown-image-12" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img12.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img12.png" alt="" decoding="async" loading="lazy" data-image-pending=""></a></p>
+<p><a class="markdown-image-link" data-fancybox="markdown-image-12" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img12.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img12.png" alt="" decoding="async" loading="lazy" width="850" height="520"></a></p>
 <p>当主节点宕机了，哨兵向主节点发送命令却得不到返回信息，过段时间哨兵确认主节点宕机后，就会随机给从节点随机投票，获得投票的节点就会当选为主节点，然后通过发布订阅模式通知其他的从节点修改配置，让它们切换主节点对象，从而实现集群正常服务。</p>
 <p>那要是哨兵宕机了怎么办呢？这样的设置还是会出现问题。所以哨兵不能只有一台，哨兵也要形成一个集群（最好三个起步），于是最终的解决方案就如下图。</p>
-<p><a class="markdown-image-link" data-fancybox="markdown-image-13" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img13.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img13.png" alt="" decoding="async" loading="lazy" data-image-pending=""></a></p>
+<p><a class="markdown-image-link" data-fancybox="markdown-image-13" data-lightbox-image="" href="https://img.yww52.com/2021/2/2021-2-15/img13.png"><img src="https://img.yww52.com/2021/2/2021-2-15/img13.png" alt="" decoding="async" loading="lazy" width="900" height="650"></a></p>
 <p>多个哨兵进行监控，当有一个哨兵检测到主节点宕机，并不会马上切换，因为有可能是哨兵的问题，所以哨兵只会主观认为主节点宕机（这种情况叫主观下线）。</p>
 <p>当一定个数（在哨兵的配置文件可以配置）的哨兵都认为主节点宕机后，那大概率就不是哨兵的问题了，那么哨兵之前就会对剩余的从节点投票，投票结束后，随机一个哨兵进行<code>failover</code>操作（这种情况叫客观下线）。</p>
 <p><code>failover</code>又称故障转移，它会从从节点中挑选一个作为Redis集群中的新的主节点。</p>
@@ -1054,4 +1054,4 @@
 <li><a href="https://www.runoob.com/redis/redis-tutorial.html">https://www.runoob.com/redis/redis-tutorial.html</a></li>
 <li><a href="https://www.cnblogs.com/daofaziran/p/10978628.html">https://www.cnblogs.com/daofaziran/p/10978628.html</a></li>
 <li><a href="https://www.jianshu.com/p/06ab9daf921d">https://www.jianshu.com/p/06ab9daf921d</a></li>
-</ul></div></div></div><div class="post-comments-divider" aria-hidden="true" data-astro-cid-vt34qafq></div><section id="artalk-comments" class="artalk-comments" aria-label="评论区"><div class="artalk-comments__container" data-artalk-comments data-artalk-server="https://blog.yww52.com" data-artalk-site="yw的博客" data-artalk-page-key="/posts/bae4ff13/" data-artalk-page-title="Redis"><div class="artalk-loading"><div class="artalk-skeleton-editor"></div><div class="artalk-skeleton-list-header"></div><div class="artalk-skeleton-comment"></div><div class="artalk-skeleton-comment"></div></div></div><button type="button" class="artalk-retry" data-artalk-retry hidden>评论加载失败，点击重试</button></section><script type="module" src="/_astro/Artalk.astro_astro_type_script_index_0_lang.Buu9Mrob.js"></script></article></div></section></main><script type="module" src="/_astro/Layout.astro_astro_type_script_index_0_lang.D7lshmdq.js"></script></body></html><script type="module" src="/_astro/BlogLayout.astro_astro_type_script_index_0_lang.C2eYZc2w.js"></script><script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BnaDumTI.js"></script>
+</ul></div></div></div><div class="post-comments-divider" aria-hidden="true" data-astro-cid-vt34qafq></div><section id="artalk-comments" class="artalk-comments" aria-label="评论区"><div class="artalk-comments__container" data-artalk-comments data-artalk-server="https://blog.yww52.com" data-artalk-site="yw的博客" data-artalk-page-key="/posts/bae4ff13/" data-artalk-page-title="Redis"><div class="artalk-loading"><div class="artalk-skeleton-editor"></div><div class="artalk-skeleton-list-header"></div><div class="artalk-skeleton-comment"></div><div class="artalk-skeleton-comment"></div></div></div><button type="button" class="artalk-retry" data-artalk-retry hidden>评论加载失败，点击重试</button></section><script type="module" src="/_astro/Artalk.astro_astro_type_script_index_0_lang.Buu9Mrob.js"></script></article></div></section></main><script type="module" src="/_astro/Layout.astro_astro_type_script_index_0_lang.D7lshmdq.js"></script></body></html><script type="module" src="/_astro/BlogLayout.astro_astro_type_script_index_0_lang.C2eYZc2w.js"></script><script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.CIpCsXy1.js"></script>
